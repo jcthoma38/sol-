@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>project sol*</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      background: white;
+      font-family: "Courier New", Courier, monospace;
+      color: #0000EE;
+      text-align: left;
+    }
+
+    .header {
+      margin-bottom: 40px;
+      line-height: 1.4;
+    }
+
+    .header .black {
+      color: black;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      color: #0000EE;
+    }
+
+    /* Large square video container */
+    .video-container {
+      width: 90vw;          /* 70% of screen width */
+      height: 70vw;         /* same as width → perfect square */
+      max-width: 800px;     /* optional limit */
+      max-height: 800px;
+      margin: 0 auto;       /* center horizontally */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: white;
+    }
+
+    video {
+      width: 180%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <div class="black">WELCOME</div>
+    <div class="black">4/2026</div>
+    <div class="blue"><b>project sol*</b></div>
+  </div>
+
+  <div class="video-container">
+    <video src="video1.mp4" autoplay loop muted playsinline></video>
+  </div>
+
+</body>
+</html>
